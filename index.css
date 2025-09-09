@@ -1,0 +1,57 @@
+/* tag de comentário */
+/* podemos selecionar uma tag peço none, pelo id (identificador único ou pela classe.) */
+body{
+    background-color: rgb(68, 219, 219);
+    background-image: url("https://designs.tattooswizard.com/cdn/shop/files/8H6PR9n099KlEuo7Svs0FTpU5xqCLejAbz7KIEtqrSo_cc617b54-c41d-4218-b04b-a9b415afae14.jpg?v=1739038354");
+    /* faz com que a imagem não se repita */
+    background-repeat: no-repeat;
+    /* faz com que a imagem cubra todo o espaço do site */
+    background-size: cover;
+}
+p{
+    color: blueviolet;
+}
+/* sempre que chamamos uma tag pelo id, adicionamos o sinal de "#" no início */
+#paragrafo{
+color: blue;
+
+}
+/* sempre que chamamos uma tag pelo id, adicionamos o sinal de "#" no início */
+.título{
+text-decoration: underline;
+font-size: 1.6rem;
+/* altera o tamanho da fonte, medidasw em (px, rem) */
+/* seleciona a família da fonte */
+font-family: Arial, Helvetica, sans-serif;
+/* altera o nível do negrito da fonte */
+font-weight: 1000;
+
+}
+
+img{
+    /* altera a altura da imagem */
+    height:400px ;
+    /* altera largura da imagem */
+    width: 100%;
+    
+}
+ul{
+    /* altera o estilo da lista */
+    list-style: none;
+    display: flex;
+    padding: 10px;
+    /* cria um espaçamento deos interno */
+    border-radius: 10px;
+    /* altera a cor de fundo */
+    background-color: bisque;
+    /* cria um espaçamento de intens */
+    gap: 10px;
+    li{
+        color: rgb(159, 92, 175);
+        /* altera a cor da fonte */
+        a{
+            text-decoration: none;
+        }
+    }
+}
+
